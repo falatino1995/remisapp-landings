@@ -875,3 +875,8 @@ body.mnav-open{overflow:hidden}
 .topic-viewer{padding-top:8px}
 .wins .win:only-child{grid-column:1/-1}
 .topic-viewer .phone-pin .pin-stick{padding-bottom:70px}
+/* App publicada: caja de "Empezá en 2 minutos" en lugar del formulario de acceso */
+.beta-start{justify-items:center;text-align:center;gap:16px}
+.beta-start .btn{width:100%;justify-content:center}
+.beta-start-play span{color:var(--muted)}
+.beta-play-link{display:inline-block}

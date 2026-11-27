@@ -53,7 +53,7 @@
     {"@type":"Question","name":"¿Tengo que dejar las otras apps?","acceptedAnswer":{"@type":"Answer","text":"No. Usás las dos cosas en paralelo. La idea es que cada pasajero que te gusta llevar te pueda pedir directo la próxima vez, y que con el tiempo dependas menos de las apps."}},
     {"@type":"Question","name":"¿Mis pasajeros tienen que descargar algo?","acceptedAnswer":{"@type":"Answer","text":"No. Entran a tu web desde el link o el QR, eligen origen y destino en el mapa y te piden el viaje desde el navegador. Si quieren, guardan tu web en la pantalla de inicio para volver a pedirte en un toque."}},
     {"@type":"Question","name":"¿Ustedes me consiguen pasajeros?","acceptedAnswer":{"@type":"Answer","text":"No: los pasajeros son tuyos. Te damos tu web, tu link y un QR para el auto, así los que ya llevás te pueden pedir directo. Como vienen de tu entorno o por recomendación, sabés quién se sube."}},
-    {"@type":"Question","name":"¿Funciona en iPhone?","acceptedAnswer":{"@type":"Answer","text":"La app nativa por ahora es para Android y está en prueba cerrada en Google Play. Desde cualquier celular, también iPhone, usás todo desde el navegador con la misma cuenta."}},
+    {"@type":"Question","name":"¿Funciona en iPhone?","acceptedAnswer":{"@type":"Answer","text":"La app nativa es para Android y ya está en Google Play como RemisApp Chofer. En iPhone usás todo desde el navegador, con la misma cuenta."}},
     {"@type":"Question","name":"¿Cómo cobro el viaje?","acceptedAnswer":{"@type":"Answer","text":"Como prefieras: efectivo, transferencia a tu alias o Mercado Pago. El precio lo decidís vos para cada viaje, y la plata va directo a vos."}}
   ]
 }
@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..800&display=swap">
 <link rel="preload" as="image" href="assets/screens/app-nueva-oferta.webp" type="image/webp">
-<link rel="stylesheet" href="/assets/site.css?v=20261106b">
+<link rel="stylesheet" href="/assets/site.css?v=20261127a">
 <script src="/assets/analytics.js"></script>
 <script src="/assets/nav.js" defer></script>
 </head>
@@ -113,7 +113,7 @@
   </div>
 </section>
 <div class="hv-band"><div class="wrap">
-      <a class="play-badge" href="#beta" aria-label="App Android en Google Play: pedí acceso anticipado"><img src="assets/google-play-badge.png" alt="Disponible en Google Play" width="161" height="48"><span>Acceso anticipado</span></a>
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.remisapp.driver" target="_blank" rel="noopener" aria-label="Bajá RemisApp Chofer en Google Play"><img src="assets/google-play-badge.png" alt="Disponible en Google Play" width="161" height="48"><span>Ya disponible</span></a>
     </div></div>
 
 
@@ -248,43 +248,22 @@
   <div class="wrap">
     <div class="beta-box">
       <div>
-        <p class="eyebrow">Acceso anticipado</p>
+        <p class="eyebrow">Fase beta</p>
         <h2>Estamos en beta.<br><span class="hl">Entrá ahora.</span></h2>
-        <img class="beta-play" src="assets/google-play-badge.png" alt="App Android en Google Play, prueba cerrada" width="161" height="48" loading="lazy">
+        <a class="beta-play-link" href="https://play.google.com/store/apps/details?id=com.remisapp.driver" target="_blank" rel="noopener" aria-label="Bajá RemisApp Chofer en Google Play"><img class="beta-play" src="assets/google-play-badge.png" alt="Disponible en Google Play" width="161" height="48" loading="lazy"></a>
         <ul class="perks">
           <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span><div><strong>Gratis y sin límite</strong><span>Todos los viajes que quieras, sin tarjeta, mientras dure la beta.</span></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><strong>La app Android antes que nadie</strong><span>Te sumamos a la prueba cerrada de Google Play.</span></div></li>
+          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><strong>Ya está en Google Play</strong><span>Bajá RemisApp Chofer en tu Android. En iPhone la usás desde el navegador, con la misma cuenta.</span></div></li>
           <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><strong>Línea directa con el equipo</strong><span>Lo que nos pidas puede entrar en la próxima versión.</span></div></li>
         </ul>
       </div>
-      <form class="form" id="beta-form" action="https://formspree.io/f/xjgalaag" method="POST">
-        <h3>Pedí tu lugar</h3>
-        <p class="sub">Te escribimos para darte acceso a la app.</p>
-        <input type="hidden" name="origen" value="beta-android">
-        <input type="hidden" name="_subject" value="Acceso anticipado: app Android">
-        <div class="field">
-          <label for="beta-nombre">Nombre</label>
-          <input id="beta-nombre" name="nombre" type="text" autocomplete="name" placeholder="Martín Herrera" required>
-        </div>
-        <div class="row2">
-          <div class="field">
-            <label for="beta-whatsapp">WhatsApp</label>
-            <input id="beta-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="351 555 0101" required>
-          </div>
-          <div class="field">
-            <label for="beta-ciudad">Ciudad</label>
-            <input id="beta-ciudad" name="ciudad" type="text" autocomplete="address-level2" placeholder="Córdoba" required>
-          </div>
-        </div>
-        <div class="field">
-          <label for="beta-gmail">Tu Gmail del celular</label>
-          <input id="beta-gmail" name="email" type="email" autocomplete="email" placeholder="tunombre@gmail.com" required>
-          <span class="hint">Es el que usás en Google Play. Lo necesitamos para habilitarte la app.</span>
-        </div>
-        <button class="btn btn-primary" type="submit">Quiero la app</button>
-        <p class="form-msg" id="beta-msg" role="status" aria-live="polite"></p>
-        <p class="form-alt">¿Tenés iPhone o no querés esperar? <a href="https://app.remisapp.info/empezar?kind=independiente">Creá tu cuenta</a> y usala desde el navegador.</p>
-      </form>
+      <div class="form beta-start">
+        <h3>Empezá en 2 minutos</h3>
+        <p class="sub">Creá tu cuenta y ya tenés tu web, tu link y tu QR para compartir.</p>
+        <a class="btn btn-primary" href="https://app.remisapp.info/empezar?kind=independiente">Creá tu cuenta gratis</a>
+        <a class="play-badge beta-start-play" href="https://play.google.com/store/apps/details?id=com.remisapp.driver" target="_blank" rel="noopener" aria-label="Bajá RemisApp Chofer en Google Play"><img src="assets/google-play-badge.png" alt="Disponible en Google Play" width="161" height="48" loading="lazy"><span>App Android</span></a>
+        <p class="form-alt">¿Tenés iPhone? Creá tu cuenta y usala desde el navegador: es la misma app.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -319,7 +298,7 @@
       </details>
       <details>
         <summary>¿Funciona en iPhone?</summary>
-        <p>La app nativa por ahora es para Android y está en prueba cerrada en Google Play. Desde cualquier celular, también iPhone, usás todo desde el navegador con la misma cuenta.</p>
+        <p>La app nativa es para Android y ya está en Google Play como RemisApp Chofer. En iPhone usás todo desde el navegador, con la misma cuenta.</p>
       </details>
       <details>
         <summary>¿Cómo cobro el viaje?</summary>
@@ -336,7 +315,7 @@
     <p class="lead">Creá tu cuenta, compartí tu link y recibí tu primer pedido. Gratis mientras dure la beta.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://app.remisapp.info/empezar?kind=independiente">Creá tu cuenta gratis</a>
-      <a class="play-badge" href="#beta" aria-label="App Android en Google Play: pedí acceso anticipado"><img src="assets/google-play-badge.png" alt="Disponible en Google Play" width="161" height="48"><span>Acceso anticipado</span></a>
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.remisapp.driver" target="_blank" rel="noopener" aria-label="Bajá RemisApp Chofer en Google Play"><img src="assets/google-play-badge.png" alt="Disponible en Google Play" width="161" height="48"><span>Ya disponible</span></a>
     </div>
   </div>
 </section>
@@ -599,34 +578,6 @@
     if (!open(location.hash.slice(1), false)) open(panels[0].id, false); else setTimeout(fromHash, 50);
   });
 
-  var form = document.getElementById('beta-form');
-  var msg = document.getElementById('beta-msg');
-  form.addEventListener('submit', async function(e){
-    e.preventDefault();
-    var btn = form.querySelector('button[type=submit]');
-    var email = form.querySelector('#beta-gmail').value.trim();
-    msg.className = 'form-msg';
-    if (!/@(gmail|googlemail)\.com$/i.test(email)) {
-      msg.classList.add('err');
-      msg.textContent = 'Para Google Play necesitamos un Gmail (termina en @gmail.com).';
-      form.querySelector('#beta-gmail').focus();
-      return;
-    }
-    btn.disabled = true; btn.textContent = 'Enviando...';
-    try {
-      var res = await fetch(form.action, { method:'POST', body:new FormData(form), headers:{ 'Accept':'application/json' } });
-      if (!res.ok) throw new Error('bad');
-      msg.classList.add('ok');
-      msg.textContent = 'Listo. Te escribimos por WhatsApp cuando tu acceso esté habilitado.';
-      form.reset();
-      if (window.posthog) posthog.capture('beta_android_signup');
-      if (window.fbq) fbq('track', 'CompleteRegistration', { content_name: 'beta_android' });
-    } catch (err) {
-      msg.classList.add('err');
-      msg.textContent = 'No se pudo enviar. Probá de nuevo o escribinos por WhatsApp.';
-    }
-    btn.disabled = false; btn.textContent = 'Quiero la app';
-  });
 })();
 </script>
 </body>
